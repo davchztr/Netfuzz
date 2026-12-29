@@ -1,0 +1,13 @@
+kasus,latency,packet_loss,utilisasi,label_penilai
+Browsing normal,25,0.2,30,
+Streaming lancar,45,0.5,65,
+Download memenuhi jatah,70,1.5,98,
+Video call tersendat,160,6,95,
+VoIP dengan latency tinggi tapi utilisasi rendah,180,0.5,10,
+WiFi lemah: loss besar tapi utilisasi rendah,60,7,20,
+Ujian daring saat jaringan padat,130,3.5,90,
+Game online ping sedang,90,2,45,
+Kasus samar di daerah peralihan,120,4,82,
+Batas latency Sedang-Tinggi,125,3,65,
+Batas utilisasi Normal-Padat,60,2,77.5,
+Semua kondisi terburuk,200,10,100,

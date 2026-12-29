@@ -1,0 +1,5 @@
+model,geser_%,rata_rata_perubahan,perubahan_terbesar
+Mamdani,-10,3.628,20.203
+Sugeno,-10,3.423,17.996
+Mamdani,10,3.634,16.075
+Sugeno,10,3.482,17.351

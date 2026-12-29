@@ -1,0 +1,4 @@
+metode,skor_awal,skor_akhir,lompatan_terbesar
+Aturan tegas,50,80,30
+Mamdani,50.000,80.816,0.765
+Sugeno,50.000,80.000,0.600

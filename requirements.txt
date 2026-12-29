@@ -1,0 +1,5 @@
+# main.py, test_netfuzz.py, dan verifikasi.py tidak butuh library tambahan.
+matplotlib      # grafik.py
+scikit-fuzzy    # banding_library.py
+scipy           # dibutuhkan scikit-fuzzy
+networkx        # dibutuhkan scikit-fuzzy

@@ -1,0 +1,7 @@
+titik,jumlah,skor_contoh,rata_rata_selisih,selisih_terbesar
+"10, 20, ..., 100",10,72.667,1.792,4.721
+"0 sampai 100, jarak 10",11,72.667,1.571,2.878
+"0 sampai 100, jarak 5",21,72.321,0.853,1.503
+"0 sampai 100, jarak 2",51,71.413,0.308,0.527
+"0 sampai 100, jarak 1",101,71.184,0.149,0.255
+"0 sampai 100, jarak 0.1",1001,70.938,0.000,0.000
