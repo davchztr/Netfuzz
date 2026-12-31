@@ -9,7 +9,7 @@ from itertools import product
 #   kurang bandwidth; prioritas tidak pernah sampai Tinggi.
 #
 # Dibaca: MATRIKS[utilisasi][latency] = output untuk packet loss (Kecil, Sedang, Besar)
-# Draf awal dari AI tools, ditinjau Mafud tanpa perubahan.
+
 MATRIKS = {
     "Longgar": {
         "Rendah": ("Rendah", "Rendah", "Menengah"),
