@@ -38,7 +38,7 @@ Untuk membandingkan hitungan manual dengan program, isi `data/studi_kasus.csv`, 
 python3 verifikasi.py         # hasilnya disimpan ke hasil/verifikasi.csv
 ```
 
-Scan hitungan manual di kertas: [Google Drive](https://drive.google.com/drive/folders/15jXZWjQYnW5cN1iUtnx70LAZILE5Sw7d?usp=sharing)
+Scan hitungan manual di kertas, file zip project, and pdf laporan ada di: [Google Drive](https://drive.google.com/drive/folders/15jXZWjQYnW5cN1iUtnx70LAZILE5Sw7d?usp=sharing)
 
 ### Seed
 
