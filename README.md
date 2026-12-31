@@ -60,14 +60,6 @@ Semua proses acak memakai seed tetap: 0 sampai 199 untuk 200 simulasi tiap skena
 | `data/studi_kasus.csv` | Hitungan manual kelompok |
 | `test_netfuzz.py` | Tes, termasuk contoh beasiswa (slide kuliah) dan Sprinkler (Modul IV) |
 
-## Kecocokan dengan materi kuliah
-
-Mesin fuzzy yang sama dijalankan pada dua contoh yang jawabannya sudah ada di materi:
-
-| Contoh | Mamdani di materi | Sugeno di materi | Program |
-|---|---|---|---|
-| Beasiswa, slide Sistem Fuzzy | 52,39 | 63,33 | cocok |
-| Sprinkler, Modul IV i-Smile 2026 | 53,4 | 55,38 | cocok |
 
 ## Contoh langkah hitung
 
