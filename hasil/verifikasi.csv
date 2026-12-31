@@ -1,0 +1,67 @@
+studi_kasus,tahap,manual,program,selisih,status
+1,mu latency Rendah,0.0000,0.0000,0.0000,cocok
+1,mu latency Sedang,0.4000,0.4000,0.0000,cocok
+1,mu latency Tinggi,0.6000,0.6000,0.0000,cocok
+1,mu packet_loss Kecil,0.7500,0.7500,0.0000,cocok
+1,mu packet_loss Sedang,0.2500,0.2500,0.0000,cocok
+1,mu packet_loss Besar,0.0000,0.0000,0.0000,cocok
+1,mu utilisasi Longgar,0.0000,0.0000,0.0000,cocok
+1,mu utilisasi Normal,0.6000,0.6000,0.0000,cocok
+1,mu utilisasi Padat,0.4000,0.4000,0.0000,cocok
+1,alpha R13,0.4000,0.4000,0.0000,cocok
+1,alpha R14,0.2500,0.2500,0.0000,cocok
+1,alpha R16,0.6000,0.6000,0.0000,cocok
+1,alpha R17,0.2500,0.2500,0.0000,cocok
+1,alpha R22,0.4000,0.4000,0.0000,cocok
+1,alpha R23,0.2500,0.2500,0.0000,cocok
+1,alpha R25,0.4000,0.4000,0.0000,cocok
+1,alpha R26,0.4000,0.2500,0.1500,BEDA
+1,agregasi Rendah,0.0000,0.0000,0.0000,cocok
+1,agregasi Menengah,0.6000,0.6000,0.0000,cocok
+1,agregasi Tinggi,0.4000,0.4000,0.0000,cocok
+1,skor Mamdani (10 titik),64.4400,64.4444,0.0044,cocok
+1,skor Sugeno,62.3200,62.0000,0.3200,BEDA
+2,mu latency Rendah,0.2500,0.2500,0.0000,cocok
+2,mu latency Sedang,0.7500,0.7500,0.0000,cocok
+2,mu latency Tinggi,0.0000,0.0000,0.0000,cocok
+2,mu packet_loss Kecil,0.0000,0.0000,0.0000,cocok
+2,mu packet_loss Sedang,0.8000,0.8000,0.0000,cocok
+2,mu packet_loss Besar,0.2000,0.2000,0.0000,cocok
+2,mu utilisasi Longgar,0.4000,0.4000,0.0000,cocok
+2,mu utilisasi Normal,0.6000,0.6000,0.0000,cocok
+2,mu utilisasi Padat,0.0000,0.0000,0.0000,cocok
+2,alpha R2,0.2500,0.2500,0.0000,cocok
+2,alpha R3,0.2000,0.2000,0.0000,cocok
+2,alpha R5,0.4000,0.4000,0.0000,cocok
+2,alpha R6,0.2000,0.2000,0.0000,cocok
+2,alpha R11,0.2500,0.2500,0.0000,cocok
+2,alpha R12,0.2000,0.2000,0.0000,cocok
+2,alpha R14,0.6000,0.6000,0.0000,cocok
+2,alpha R15,0.2000,0.2000,0.0000,cocok
+2,agregasi Rendah,0.4000,0.4000,0.0000,cocok
+2,agregasi Menengah,0.6000,0.6000,0.0000,cocok
+2,agregasi Tinggi,0.2000,0.2000,0.0000,cocok
+2,skor Mamdani (10 titik),47.8900,47.8947,0.0047,cocok
+2,skor Sugeno,44.1300,45.0000,0.8700,BEDA
+3,mu latency Rendah,0.5000,0.5000,0.0000,cocok
+3,mu latency Sedang,0.5000,0.5000,0.0000,cocok
+3,mu latency Tinggi,0.0000,0.0000,0.0000,cocok
+3,mu packet_loss Kecil,0.0000,0.0000,0.0000,cocok
+3,mu packet_loss Sedang,0.5000,0.5000,0.0000,cocok
+3,mu packet_loss Besar,0.5000,0.5000,0.0000,cocok
+3,mu utilisasi Longgar,0.5000,0.5000,0.0000,cocok
+3,mu utilisasi Normal,0.5000,0.5000,0.0000,cocok
+3,mu utilisasi Padat,0.0000,0.0000,0.0000,cocok
+3,alpha R2,0.5000,0.5000,0.0000,cocok
+3,alpha R3,0.5000,0.5000,0.0000,cocok
+3,alpha R5,0.5000,0.5000,0.0000,cocok
+3,alpha R6,0.5000,0.5000,0.0000,cocok
+3,alpha R11,0.5000,0.5000,0.0000,cocok
+3,alpha R12,0.5000,0.5000,0.0000,cocok
+3,alpha R14,0.5000,0.5000,0.0000,cocok
+3,alpha R15,0.5000,0.5000,0.0000,cocok
+3,agregasi Rendah,0.5000,0.5000,0.0000,cocok
+3,agregasi Menengah,0.5000,0.5000,0.0000,cocok
+3,agregasi Tinggi,0.5000,0.5000,0.0000,cocok
+3,skor Mamdani (10 titik),55.0000,55.0000,0.0000,cocok
+3,skor Sugeno,46.2500,50.0000,3.7500,BEDA

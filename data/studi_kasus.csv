@@ -1,1 +1,4 @@
 studi_kasus,latency,packet_loss,utilisasi,latency_Rendah,latency_Sedang,latency_Tinggi,packet_loss_Kecil,packet_loss_Sedang,packet_loss_Besar,utilisasi_Longgar,utilisasi_Normal,utilisasi_Padat,alpha,Rendah,Menengah,Tinggi,mamdani_10_titik,sugeno
+1,130.0,1.5,76.0,0,0.4,0.6,0.75,0.25,0,0,0.6,0.4,R13:0.4;R14:0.25;R16:0.6;R17:0.25;R22:0.4;R23:0.25;R25:0.4;R26:0.4,0,0.6,0.4,64.44,62.32
+2,70.0,3.4,52.0,0.25,0.75,0,0,0.8,0.2,0.4,0.6,0,R2:0.25;R3:0.2;R5:0.4;R6:0.2;R11:0.25;R12:0.2;R14:0.6;R15:0.2,0.4,0.6,0.2,47.89,44.13
+3,60.0,4.0,50.0,0.5,0.5,0,0,0.5,0.5,0.5,0.5,0,R2:0.5;R3:0.5;R5:0.5;R6:0.5;R11:0.5;R12:0.5;R14:0.5;R15:0.5,0.5,0.5,0.5,55,46.25

@@ -13,6 +13,7 @@ Masuk dulu ke folder yang berisi `main.py`, lalu:
 ```bash
 python3 main.py               # semua pengujian, tabel disimpan ke hasil/
 python3 main.py 120 4 82      # satu kasus beserta langkah hitungnya
+python3 input_data.py         # ketik data sendiri satu per satu
 python3 test_netfuzz.py       # tes validasi
 ```
 
