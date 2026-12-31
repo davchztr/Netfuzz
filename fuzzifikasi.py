@@ -5,9 +5,7 @@
 #   Segitiga adalah trapesium dengan b == c.
 #   Bahu kiri memakai a == b, bahu kanan memakai c == d.
 #
-# TODO kelompok: angka di bawah masih rancangan awal. Cocokkan dengan referensi
-# (misalnya rekomendasi latency dan packet loss untuk VoIP/video call), lalu
-# cantumkan sumbernya di laporan.
+# Sebagian batas punya sumber, sisanya asumsi (lihat laporan).
 HIMPUNAN = {
     "latency": {  # ms
         "Rendah": (0, 0, 40, 80),
